@@ -1,0 +1,22 @@
+*{
+    background-color: rgb(41, 97, 32);
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+.title{
+    font-size: 2em;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+.carta{
+    position: relative;
+    width: 100px;
+    left: 100px;
+    margin-left: -70px;
+}
+#computer-carta, #player-carta{
+    height: 180px;
+    left: 100px;
+}
